@@ -1,0 +1,5 @@
+Talu 3600
+Haroon 1500
+Qaisar 500
+talal 500
+Talal 300

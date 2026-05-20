@@ -1,0 +1,21 @@
+﻿  main.cpp
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\utils.h(32,20): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'main.cpp')
+  
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(20,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(109,45): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(166,33): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(172,33): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(221,61): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(222,36): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(241,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(241,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(250,97): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(250,65): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(258,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(258,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(274,89): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(274,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(317,81): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\PF\main.cpp(322,72): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  PF.vcxproj -> C:\Users\amina_98geew2\OneDrive\Documents\University\Semester-1\PF Project\Group 4 - Project\PF (Final)\PF\Debug\PF.exe
